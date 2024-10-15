@@ -16,7 +16,7 @@ Welcome to the official wiki for [BetaKey - Advanced Beta Access System](https:/
 
 **BetaKey - Advanced Beta Access System** is designed to simplify and automate beta key distribution for your projects. It is versatile and can be integrated with multiple platforms to provide a seamless experience for your users.
 
-- **Version**: 3.2-RELEASE
+- **Version**: 3.3-SNAPSHOT
 - **Supported Platforms**: BungeeCord, Spigot, Discord, Apache 2.0
 - [More Details](https://builtbybit.com/resources/betakey-advanced-beta-access-system.18428/)
 
