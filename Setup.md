@@ -3,12 +3,12 @@
 Welcome to the official wiki for [BetaKey - Advanced Beta Access System](https://builtbybit.com/resources/betakey-advanced-beta-access-system.18428/)! Here you'll find comprehensive guides, tutorials, and documentation to help you make the most of BetaKey. Whether you're setting up the Bungee or Spigot plugins, integrating with a Discord bot, or configuring the website, we've got you covered.
 
 ## 📑 Table of Contents
-- [🚀 Getting Started](#getting-started)
-- [🔌 Plugin - Bungee](#plugin---bungee)
-- [🔌 Plugin - Spigot](#plugin---spigot)
-- [🤖 Discord Bot](#discord-bot)
-- [🌐 Website](#website)
-- [🛠️ Support](#support)
+- [🚀 Getting Started](#-getting-started)
+- [🔌 Plugin - Bungee](#-plugin---bungee)
+- [🔌 Plugin - Spigot](#-plugin---spigot)
+- [🤖 Discord Bot](#-discord-bot)
+- [🌐 Website](#-website)
+- [🛠️ Support](#%EF%B8%8F-support)
 
 ---
 
